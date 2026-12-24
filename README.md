@@ -26,14 +26,15 @@ mkdir -p "$HOME/.agents/skills"
 ln -s "$(pwd)/public-skills/hill-climb" "$HOME/.agents/skills/hill-climb"
 ```
 
-## Companion Community Skills Referenced
+## Companion Skills Referenced
 
-The [`hill-climb`](hill-climb/SKILL.md) skill composes these open-source skills:
+The [`hill-climb`](hill-climb/SKILL.md) skill composes these skills:
 
 - **[Inference Optimisation Skill](https://github.com/sybil-solutions/inference-optimisation-skill)** — Hardware roofline modeling, noise-controlled A/B experiment ledgers, and live qualification gates.
 - **[Move 37 Skill](https://github.com/DannyMac180/skills/tree/main/move-37)** *(inspired by [Attention Heads](https://www.attentionheads.ai/move-37))* — First-principles structural reframing once incremental tuning plateaus.
-- **Hugging Face CLI (`hf-cli`)** — Downloading and managing model checkpoints from Hugging Face Hub.
-- **`tbcp`** — Fast Mac-to-Mac file transfers over native macOS Thunderbolt direct memory transfers (RDMA).
+- **[Hugging Face CLI (`hf-cli`)](https://github.com/huggingface/huggingface_hub)** — Downloading and managing model checkpoints from Hugging Face Hub (installed via `hf skills add`).
+- **[`tbcp`](https://github.com/dleonard00/tbcp)** ([`SKILL.md`](https://github.com/dleonard00/tbcp/blob/main/SKILL.md)) — Fast Mac-to-Mac file transfers over native macOS Thunderbolt direct memory transfers (RDMA).
+- **[`model-gateway`](https://github.com/dleonard00/model-gateway)** *(optional cluster router)* — Multi-host OpenAI/Anthropic model discovery and routing.
 
 ## License
 

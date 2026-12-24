@@ -27,23 +27,26 @@ publishing.
 
 This skill orchestrates five specialized skills. **Always follow this exact order:**
 
-1. **`inference-optimisation`** *(Mandatory First — [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill))* —
+1. **`inference-optimisation`** *(Mandatory First — [GitHub: sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill))* —
    Establish an honest baseline against the stock server, compute the theoretical
    memory-bandwidth and compute roofline, capture golden accuracy and capability
    references, profile real hotspots, run noise-controlled A/B experiments logged
    in a ledger, and exhaust standard optimizations first.
-2. **`move-37`** *(Only After Standard Optimizations Plateau — [DannyMac180/skills/move-37](https://github.com/DannyMac180/skills/tree/main/move-37), [Attention Heads](https://www.attentionheads.ai/move-37))* —
+2. **`move-37`** *(Only After Standard Optimizations Plateau — [GitHub: DannyMac180/skills/move-37](https://github.com/DannyMac180/skills/tree/main/move-37), [Attention Heads](https://www.attentionheads.ai/move-37))* —
    Step back from incremental tuning, surface hidden assumptions baked into the
    engine architecture, propose structurally distinct approaches, and validate
    them under the exact same A/B ledger and lossless accuracy/capability gates.
-3. **`hf-cli`** — Download target checkpoints, speculative drafters, and
-   verification assets cleanly into `$HOME/models/<org>/<model-name>` (or your
-   workspace's configured models directory).
-4. **`tbcp`** — Transfer large model checkpoints (>50 MB) between Apple Silicon
-   Macs over native macOS Thunderbolt direct memory transfers (RDMA) at 9+ GB/s
-   and diagnose multi-rail link health (`tbcp doctor` / `tbcp bench`).
-5. **`model-gateway`** — Discover live cluster topology/capacity and keep central
-   serving metadata (`models.toml`) synchronized after each qualified win.
+3. **`hf-cli`** *([GitHub: huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub), installed via `hf skills add`)* —
+   Download target checkpoints, speculative drafters, and verification assets
+   cleanly into `$HOME/models/<org>/<model-name>` (or your workspace's configured
+   models directory).
+4. **`tbcp`** *([GitHub: dleonard00/tbcp](https://github.com/dleonard00/tbcp) · [`SKILL.md`](https://github.com/dleonard00/tbcp/blob/main/SKILL.md))* —
+   Transfer large model checkpoints (>50 MB) between Apple Silicon Macs over
+   native macOS Thunderbolt direct memory transfers (RDMA) at 9+ GB/s and
+   diagnose multi-rail link health (`tbcp doctor` / `tbcp bench`).
+5. **`model-gateway`** *([GitHub: dleonard00/model-gateway](https://github.com/dleonard00/model-gateway), optional cluster router)* —
+   Discover live cluster topology/capacity and keep central serving metadata
+   (`models.toml`) synchronized after each qualified win.
 
 > **Research Fetching Rule:** When auditing community breakthroughs (GitHub PRs,
 > papers, or X/Twitter posts with embedded media or chained threads), use standard
@@ -363,3 +366,9 @@ comments, SVG charts) of anything specific to your private environment:
   `resume-progress.md` (exact commit/diff state, verified metrics so far, next
   step, and lock status), commit/push completed changes, update central configs,
   and leave all nodes cleanly idle.
+
+---
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)).
